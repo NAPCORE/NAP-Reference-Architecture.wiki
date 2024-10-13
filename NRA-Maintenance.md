@@ -1,7 +1,5 @@
 
-***This document outlines procedures for taking in feedback to update NAP reference architecture (NRA).***
-
-**Author:** *Me*
+*This document outlines procedures for taking in feedback to update NAP reference architecture (NRA).*
 
 **History**
 
